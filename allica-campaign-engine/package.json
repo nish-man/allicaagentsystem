@@ -1,0 +1,7 @@
+{
+  "name": "allica-campaign-effectiveness-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Live multi-agent campaign effectiveness orchestration, built for an Allica Bank interview follow-up.",
+  "type": "module"
+}
