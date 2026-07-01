@@ -162,12 +162,87 @@
   .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--muted)}
   .foot .nm{font-weight:600;color:var(--ink)}
 
+  /* tabs */
+  .tabs{display:flex;gap:4px;background:var(--paper-2);border:1px solid var(--line);border-radius:10px;padding:4px}
+  .tab{font:inherit;font-family:'Inter';font-size:13px;font-weight:500;color:var(--muted);border:0;background:transparent;padding:7px 15px;border-radius:7px;cursor:pointer;transition:.18s;white-space:nowrap}
+  .tab[aria-selected="true"]{background:var(--card);color:var(--ink);box-shadow:var(--shadow)}
+  .tab:hover:not([aria-selected="true"]){color:var(--ink)}
+  .view{display:none}.view.on{display:block}
+
+  /* production tab */
+  .prod-hero{padding:54px 0 26px}
+  .prod-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+  .prod-full{margin-bottom:18px}
+  .pblock{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;box-shadow:var(--shadow)}
+  .pblock-h{display:flex;align-items:center;gap:11px;margin-bottom:18px}
+  .pblock-ic{width:36px;height:36px;border-radius:10px;background:var(--orange-soft);display:grid;place-items:center;flex:none}
+  .pblock-ic svg{width:18px;height:18px;stroke:var(--orange-deep);fill:none;stroke-width:1.8}
+  .pblock-ic.navy{background:#EDF0F5}.pblock-ic.navy svg{stroke:var(--navy)}
+  .pblock-ic.green{background:var(--green-soft)}.pblock-ic.green svg{stroke:var(--green)}
+  .pblock-ic.amber{background:var(--amber-soft)}.pblock-ic.amber svg{stroke:var(--amber)}
+  .pblock-title{font-family:'Space Grotesk';font-size:16px;font-weight:600;letter-spacing:-.01em}
+  .pblock-sub{font-size:12px;color:var(--muted);margin-top:2px}
+
+  /* day rows */
+  .day-rows{display:flex;flex-direction:column;gap:0}
+  .day{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+  .day:last-child{border-bottom:0;padding-bottom:0}
+  .day-rail{display:flex;flex-direction:column;align-items:center;flex:none;width:48px}
+  .day-badge{background:var(--orange);color:#fff;font-family:'JetBrains Mono';font-size:10px;font-weight:600;padding:4px 6px;border-radius:7px;text-align:center;line-height:1.2;white-space:nowrap}
+  .day-stem{width:2px;flex:1;background:var(--line);margin:4px 0}
+  .day-body{flex:1;padding-bottom:4px}
+  .day-title{font-size:13.5px;font-weight:600;color:var(--ink);margin-bottom:4px}
+  .day-outputs{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
+  .day-out{font-family:'JetBrains Mono';font-size:10px;background:var(--orange-soft);color:var(--orange-deep);border:1px solid var(--orange-line);padding:3px 8px;border-radius:6px}
+  .day-out.g{background:var(--green-soft);color:var(--green);border-color:#BFE0CB}
+  .day-out.n{background:#EDF0F5;color:var(--navy);border-color:#D4DCE8}
+  .day-desc{font-size:12.5px;color:var(--muted);line-height:1.55;margin-top:4px}
+
+  /* guardrail rows */
+  .grail{padding:13px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:200px 1fr 1fr;gap:14px;align-items:start}
+  .grail:last-child{border-bottom:0;padding-bottom:0}
+  .grail-name{font-size:13px;font-weight:600;color:var(--ink)}
+  .grail-type{font-family:'JetBrains Mono';font-size:10px;padding:3px 7px;border-radius:6px;display:inline-block;margin-top:4px}
+  .gt-det{background:#EDF0F5;color:var(--navy)}
+  .gt-llm{background:var(--orange-soft);color:var(--orange-deep)}
+  .gt-human{background:var(--amber-soft);color:var(--amber)}
+  .grail-trigger{font-size:12px;color:var(--muted);line-height:1.5}
+  .grail-action{font-size:12px;color:var(--ink);line-height:1.5;font-weight:500}
+  .grail-hdr{font-family:'JetBrains Mono';font-size:10.5px;color:var(--muted-2);text-transform:uppercase;letter-spacing:.06em;padding-bottom:9px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:200px 1fr 1fr;gap:14px;margin-bottom:4px}
+
+  /* eval rows */
+  .eval-row{padding:13px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:180px 120px 1fr;gap:14px;align-items:start}
+  .eval-row:last-child{border-bottom:0;padding-bottom:0}
+  .eval-hdr{font-family:'JetBrains Mono';font-size:10.5px;color:var(--muted-2);text-transform:uppercase;letter-spacing:.06em;padding-bottom:9px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:180px 120px 1fr;gap:14px;margin-bottom:4px}
+  .eval-name{font-size:13px;font-weight:600;color:var(--ink)}
+  .eval-metric{font-family:'JetBrains Mono';font-size:11px;color:var(--orange-deep);background:var(--orange-soft);padding:3px 8px;border-radius:6px;display:inline-block}
+  .eval-desc{font-size:12px;color:var(--muted);line-height:1.55}
+
+  /* runbook */
+  .rb-item{padding:14px 0;border-bottom:1px solid var(--line);display:flex;gap:16px}
+  .rb-item:last-child{border-bottom:0;padding-bottom:0}
+  .rb-num{font-family:'JetBrains Mono';font-size:12px;font-weight:600;color:var(--orange);width:24px;flex:none;padding-top:2px}
+  .rb-title{font-size:13.5px;font-weight:600;color:var(--ink);margin-bottom:5px}
+  .rb-body{font-size:12.5px;color:var(--muted);line-height:1.6}
+  .rb-code{font-family:'JetBrains Mono';font-size:11.5px;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px 13px;margin-top:8px;color:var(--navy);line-height:1.7}
+
+  /* principle banner */
+  .principle{background:var(--navy);color:#E7ECF5;border-radius:16px;padding:22px 24px;margin-bottom:18px;display:flex;gap:18px;align-items:flex-start}
+  .principle .pic{width:40px;height:40px;border-radius:11px;background:rgba(255,90,0,.25);display:grid;place-items:center;flex:none}
+  .principle .pic svg{width:20px;height:20px;stroke:var(--orange);fill:none;stroke-width:1.8}
+  .principle .pl{font-family:'JetBrains Mono';font-size:10.5px;color:var(--orange);letter-spacing:.07em;text-transform:uppercase;margin-bottom:6px}
+  .principle .pb{font-size:15px;line-height:1.6;max-width:80ch}
+
   @media(max-width:880px){
     .subs{grid-template-columns:repeat(2,1fr)}
     .grid2{grid-template-columns:1fr}
+    .prod-grid{grid-template-columns:1fr}
     .run{margin-left:0;width:100%;justify-content:center}
     .fld select{min-width:0;width:100%}
     .fld{width:100%}
+    .grail,.grail-hdr{grid-template-columns:1fr}
+    .eval-row,.eval-hdr{grid-template-columns:1fr}
+    .tabs{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);box-shadow:var(--shadow-lg);z-index:60}
   }
 </style>
 </head>
@@ -184,9 +259,14 @@
       <span>Campaign Effectiveness Engine<small>Live agent orchestration · prepared for Allica Bank by Nishant Mantripragada</small></span>
     </div>
     <div class="status"><span class="led" id="led"></span><span id="statusTx">idle</span></div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-v="demo">Live demo</button>
+      <button class="tab" role="tab" aria-selected="false" data-v="prod">10-day plan</button>
+    </div>
   </div>
 </div>
 
+<div class="view on" id="v-demo">
 <div class="wrap">
 
   <div class="hero">
@@ -267,6 +347,250 @@
     </div>
   </footer>
 </div>
+</div><!-- /v-demo -->
+
+<!-- ===================== PRODUCTION TAB ===================== -->
+<div class="view" id="v-prod">
+<div class="wrap">
+
+  <div class="prod-hero">
+    <span class="eyebrow">From demo to production</span>
+    <h1>What the first <span class="o">10 days</span> actually produce.</h1>
+    <p class="lede">A delivery plan, a guardrail design, an eval framework, and a runbook. Written as if this is the real brief, not a follow-up exercise. The live demo at the top of this page is day 10's output. Everything here is the work that makes it durable.</p>
+    <div class="meta">
+      <span class="chip o">10-day sprint plan</span>
+      <span class="chip">Guardrails + evals</span>
+      <span class="chip">Operator runbook</span>
+      <a href="https://allicaagentsystem.vercel.app" target="_blank" style="text-decoration:none"><span class="chip" style="cursor:pointer;border-color:var(--orange-line);color:var(--orange-deep)">View live demo</span></a>
+    </div>
+  </div>
+
+  <div class="principle">
+    <div class="pic"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+    <div>
+      <div class="pl">Governing principle</div>
+      <div class="pb">The test for any AI system built inside a regulated bank is not whether it works on the day it ships. It is whether it still works correctly, and is still understood, six months after the person who built it has left. Every decision in this plan is made with that constraint in mind.</div>
+    </div>
+  </div>
+
+  <!-- 10-day plan -->
+  <div class="prod-full">
+    <div class="pblock">
+      <div class="pblock-h">
+        <div class="pblock-ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+        <div><div class="pblock-title">10-Day Delivery Plan</div><div class="pblock-sub">Outputs per block, not activities. Each day ends with something that exists and can be reviewed.</div></div>
+      </div>
+      <div class="day-rows">
+
+        <div class="day">
+          <div class="day-rail"><div class="day-badge">Days<br>1–2</div><div class="day-stem"></div></div>
+          <div class="day-body">
+            <div class="day-title">Audit and architecture</div>
+            <div class="day-desc">Map every recurring analytical task across the Growth function. Score each on frequency, time cost, and how much genuine judgment it requires versus mechanical assembly. Decide what becomes an agent, what becomes a sub-agent, and what stays deterministic. Write this down as an architecture decision record before writing any code.</div>
+            <div class="day-outputs"><span class="day-out n">Architecture decision record</span><span class="day-out n">Task audit spreadsheet</span><span class="day-out n">Agent boundary document</span></div>
+          </div>
+        </div>
+
+        <div class="day">
+          <div class="day-rail"><div class="day-badge">Days<br>3–4</div><div class="day-stem"></div></div>
+          <div class="day-body">
+            <div class="day-title">Data layer and prompt foundation</div>
+            <div class="day-desc">Connect to the real data sources. HubSpot API first via the CRM connector, then HockeyStack export. Define the data schema each sub-agent receives. Write and version the first prompt for each sub-agent. Establish the prompt versioning convention so future changes are trackable. No agent logic yet, just clean data in and structured data out.</div>
+            <div class="day-outputs"><span class="day-out">HubSpot API integration</span><span class="day-out">Data schema per agent</span><span class="day-out n">Versioned prompt library v0.1</span></div>
+          </div>
+        </div>
+
+        <div class="day">
+          <div class="day-rail"><div class="day-badge">Days<br>5–6</div><div class="day-stem"></div></div>
+          <div class="day-body">
+            <div class="day-title">Sub-agents built with evals from day one</div>
+            <div class="day-desc">Build all five source sub-agents. Each one ships with its own eval suite before it is considered done. The eval runs on three labelled test cases per agent: a clear positive, a clear negative, and an ambiguous edge case. An agent that cannot pass its own evals does not get wired into the orchestrator.</div>
+            <div class="day-outputs"><span class="day-out">5 sub-agents deployed</span><span class="day-out g">Eval suite per agent (15 cases)</span><span class="day-out n">Baseline accuracy logged</span></div>
+          </div>
+        </div>
+
+        <div class="day">
+          <div class="day-rail"><div class="day-badge">Days<br>7–8</div><div class="day-stem"></div></div>
+          <div class="day-body">
+            <div class="day-title">Orchestrator, guardrails, and first live run</div>
+            <div class="day-desc">Wire the orchestrator. Implement all guardrails as defined in the guardrail design below. Run the full system against real Growth function data for the first time in a sandboxed environment, not production. Review every output manually. Log any case where the synthesis disagrees with what a human would conclude and treat each one as a prompt improvement task.</div>
+            <div class="day-outputs"><span class="day-out">Orchestrator live</span><span class="day-out g">All guardrails implemented</span><span class="day-out">First live run logged</span><span class="day-out n">Disagreement cases documented</span></div>
+          </div>
+        </div>
+
+        <div class="day">
+          <div class="day-rail"><div class="day-badge">Days<br>9–10</div><div class="day-stem"></div></div>
+          <div class="day-body">
+            <div class="day-title">Hardening, runbook, and handoff</div>
+            <div class="day-desc">Run the system with a second pair of eyes on every output. Fix any prompt or logic issues surfaced in days 7 to 8. Write the operator runbook. Have someone who was not involved in building test the whole system using only the runbook as a guide. If they cannot run it, the handoff is not ready. Ship when they can.</div>
+            <div class="day-outputs"><span class="day-out g">Operator runbook complete</span><span class="day-out g">External handoff test passed</span><span class="day-out g">System production-ready</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- guardrails + evals grid -->
+  <div class="prod-grid">
+
+    <!-- guardrails -->
+    <div class="pblock">
+      <div class="pblock-h">
+        <div class="pblock-ic navy"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V7z"/></svg></div>
+        <div><div class="pblock-title">Guardrail Design</div><div class="pblock-sub">Specific to a regulated bank's Growth function. Not generic.</div></div>
+      </div>
+      <div class="grail-hdr"><span>Guardrail</span><span>Trigger</span><span>Action</span></div>
+
+      <div class="grail">
+        <div><div class="grail-name">Attribution disagreement threshold</div><div class="grail-type gt-det">deterministic</div></div>
+        <div class="grail-trigger">HubSpot last-touch and HockeyStack multi-touch attribution for a campaign differ by more than 30 percentage points</div>
+        <div class="grail-action">Flag the conflict explicitly in the synthesis output. Never average the two signals. Surface which one is being trusted and why.</div>
+      </div>
+
+      <div class="grail">
+        <div><div class="grail-name">Low confidence gate</div><div class="grail-type gt-llm">llm check</div></div>
+        <div class="grail-trigger">A sub-agent returns a headline with hedging language: "unclear", "insufficient data", "cannot determine"</div>
+        <div class="grail-action">Block that sub-agent's output from reaching the synthesis layer. Orchestrator notes the gap explicitly in the final report rather than filling it with a guess.</div>
+      </div>
+
+      <div class="grail">
+        <div><div class="grail-name">Spend reallocation cap</div><div class="grail-type gt-det">deterministic</div></div>
+        <div class="grail-trigger">The synthesis recommends moving more than 40% of any single channel's budget</div>
+        <div class="grail-action">Hard cap the recommendation at 40% and flag that a human sign-off is required before acting on any reallocation above this threshold.</div>
+      </div>
+
+      <div class="grail">
+        <div><div class="grail-name">Human escalation trigger</div><div class="grail-type gt-human">human-in-loop</div></div>
+        <div class="grail-trigger">Three or more sub-agents return conflicting signals on the same campaign within a single run</div>
+        <div class="grail-action">Orchestrator pauses synthesis, surfaces all three conflicting reads side by side, and routes to a human reviewer before producing a final recommendation.</div>
+      </div>
+
+      <div class="grail">
+        <div><div class="grail-name">Stale data block</div><div class="grail-type gt-det">deterministic</div></div>
+        <div class="grail-trigger">Any data source has not been refreshed within 72 hours</div>
+        <div class="grail-action">Block the affected sub-agent from running. Report which source is stale and when it was last updated. Never run the synthesis on data that may no longer reflect current campaign state.</div>
+      </div>
+
+      <div class="grail">
+        <div><div class="grail-name">Model degradation alert</div><div class="grail-type gt-llm">llm eval</div></div>
+        <div class="grail-trigger">Weekly eval score for any sub-agent drops more than 10 points from its baseline</div>
+        <div class="grail-action">Trigger a prompt review. Log the degradation with the specific cases that failed. Do not update prompts without versioning the change and re-running the full eval suite.</div>
+      </div>
+
+    </div>
+
+    <!-- eval framework -->
+    <div class="pblock">
+      <div class="pblock-h">
+        <div class="pblock-ic green"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div>
+        <div><div class="pblock-title">Eval Framework</div><div class="pblock-sub">How you know the system is working correctly over time, not just on launch day.</div></div>
+      </div>
+      <div class="eval-hdr"><span>Eval</span><span>Metric</span><span>Method and alert</span></div>
+
+      <div class="eval-row">
+        <div class="eval-name">Sub-agent accuracy</div>
+        <div><span class="eval-metric">per-agent score</span></div>
+        <div class="eval-desc">3 labelled test cases per agent run weekly. Score = correct reads divided by total. Baseline set on week 1. Alert if any agent drops more than 10 points.</div>
+      </div>
+
+      <div class="eval-row">
+        <div class="eval-name">Synthesis coherence</div>
+        <div><span class="eval-metric">human review</span></div>
+        <div class="eval-desc">A human reviewer scores the final report against the five sub-agent outputs once per week. Flags any case where the synthesis contradicts a sub-agent without explaining why.</div>
+      </div>
+
+      <div class="eval-row">
+        <div class="eval-name">Attribution conflict detection</div>
+        <div><span class="eval-metric">detection rate</span></div>
+        <div class="eval-desc">Inject a synthetic test case with a known HubSpot vs HockeyStack conflict. System must surface the conflict in output. Run monthly. Pass or fail.</div>
+      </div>
+
+      <div class="eval-row">
+        <div class="eval-name">Guardrail activation rate</div>
+        <div><span class="eval-metric">% runs triggered</span></div>
+        <div class="eval-desc">Track how often each guardrail fires. A guardrail that never fires may not be calibrated correctly. A guardrail that fires on every run may be set too sensitively.</div>
+      </div>
+
+      <div class="eval-row">
+        <div class="eval-name">Recommendation stability</div>
+        <div><span class="eval-metric">delta vs prior week</span></div>
+        <div class="eval-desc">Compare this week's scorecard to last week's on the same data. Large unexplained swings in scores indicate prompt drift or model update effects. Investigate anything that moves more than 15 points.</div>
+      </div>
+
+      <div class="eval-row">
+        <div class="eval-name">Runbook coverage</div>
+        <div><span class="eval-metric">task pass rate</span></div>
+        <div class="eval-desc">A person unfamiliar with the system attempts 5 standard operator tasks using only the runbook. Pass rate must be 100% before the system is considered production-ready.</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- runbook -->
+  <div class="prod-full">
+    <div class="pblock">
+      <div class="pblock-h">
+        <div class="pblock-ic amber"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg></div>
+        <div><div class="pblock-title">Operator Runbook</div><div class="pblock-sub">What to do when something breaks, changes, or needs extending. Written for someone who did not build this.</div></div>
+      </div>
+
+      <div class="rb-item">
+        <div class="rb-num">01</div>
+        <div>
+          <div class="rb-title">A sub-agent returns an error</div>
+          <div class="rb-body">Check the data source first, not the agent. Most failures are stale or malformed input, not agent logic. If the HubSpot pull returned an empty response, re-run the data fetch before touching the prompt. If the error persists after a clean data pull, check the prompt version log and compare against the last known-good version.</div>
+          <div class="rb-code">1. Verify data source freshness (72hr rule)<br>2. Re-run data fetch for affected source<br>3. If still failing: check /logs/agent-errors for stack trace<br>4. Roll back to previous prompt version if prompt was recently changed<br>5. Escalate to owner if unresolved after 2 attempts</div>
+        </div>
+      </div>
+
+      <div class="rb-item">
+        <div class="rb-num">02</div>
+        <div>
+          <div class="rb-title">Updating a prompt</div>
+          <div class="rb-body">Never update a prompt in production without versioning it first. The convention is agent-name/v{n}.txt. Increment the version number, run the full eval suite on the new version, and only deploy if the score is equal to or higher than the previous version's baseline. Document the reason for the change and the eval result in the prompt change log.</div>
+          <div class="rb-code">1. Copy current prompt to /prompts/agent-name/v{n}.txt<br>2. Make changes in v{n+1}.txt<br>3. Run eval suite: npm run eval --agent=agent-name<br>4. Compare score to baseline in /evals/baselines.json<br>5. Deploy only if score >= baseline<br>6. Log change in /prompts/CHANGELOG.md</div>
+        </div>
+      </div>
+
+      <div class="rb-item">
+        <div class="rb-num">03</div>
+        <div>
+          <div class="rb-title">Adding a new data source</div>
+          <div class="rb-body">Each new source requires a new sub-agent, a data schema definition, a prompt, and an eval suite before it touches the orchestrator. Do not wire a new source directly into the synthesis layer. Follow the same build sequence as the original five: schema first, prompt second, evals third, orchestrator wiring last.</div>
+          <div class="rb-code">1. Define data schema in /schemas/source-name.json<br>2. Write sub-agent in /agents/source-name.js<br>3. Write prompt in /prompts/source-name/v1.txt<br>4. Add 3 labelled test cases to /evals/source-name/<br>5. Run evals and log baseline<br>6. Add source to orchestrator routing in /orchestrator/index.js</div>
+        </div>
+      </div>
+
+      <div class="rb-item">
+        <div class="rb-num">04</div>
+        <div>
+          <div class="rb-title">Weekly eval run</div>
+          <div class="rb-body">Run every Monday before the Growth team's weekly reporting cycle. Results are logged automatically to /evals/weekly/. If any agent drops more than 10 points from its baseline, do not use that agent's output in the current week's report. Investigate the degradation before the next run.</div>
+          <div class="rb-code">npm run eval:weekly<br><br>// Outputs scores per agent to /evals/weekly/YYYY-MM-DD.json<br>// Alerts to Slack #growth-ai-alerts if any agent drops 10+ points<br>// Full report viewable at /evals/dashboard</div>
+        </div>
+      </div>
+
+      <div class="rb-item">
+        <div class="rb-num">05</div>
+        <div>
+          <div class="rb-title">Ownership and escalation</div>
+          <div class="rb-body">Each agent has a named owner listed in /OWNERS.md. If the owner changes, update the file immediately. Escalation path: agent owner first, then Growth AI engineering lead, then VP of Growth if the system is producing output that is influencing a budget decision and cannot be verified. When in doubt, do not act on the output until it is verified by a human.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <div class="foot">
+      <p><span class="nm">Nishant Mantripragada</span> · follow-up on Growth AI systems</p>
+      <p>Built around Allica's GTM stack · June 2026</p>
+    </div>
+  </footer>
+
+</div>
+</div><!-- /v-prod -->
 
 <script>
 const SOURCES = [
@@ -398,6 +722,16 @@ function renderReport(rep){
 }
 
 runBtn.addEventListener('click',run);
+
+/* ---- tab switching ---- */
+const tabs=[...document.querySelectorAll('.tab')];
+const views={demo:document.getElementById('v-demo'),prod:document.getElementById('v-prod')};
+tabs.forEach(t=>t.addEventListener('click',()=>{
+  tabs.forEach(x=>x.setAttribute('aria-selected',x===t));
+  Object.values(views).forEach(v=>v.classList.remove('on'));
+  views[t.dataset.v].classList.add('on');
+  window.scrollTo({top:0,behavior:'smooth'});
+}));
 </script>
 </body>
 </html>
